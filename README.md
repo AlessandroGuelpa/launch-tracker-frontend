@@ -1,6 +1,6 @@
 # 🚀 Launch Tracker — Frontend
 
-Mission-control style dashboard for global orbital launch data. Consumes the [Launch Tracker API](https://github.com/yourusername/launch-tracker-api) (Rails) and visualizes launches, statistics, and real-time countdowns.
+Mission-control style dashboard for global orbital launch data. Consumes the [Launch Tracker API](https://github.com/AlessandroGuelpa/launcher-tracker-api) (Rails) and visualizes launches, statistics, and real-time countdowns.
 
 **Live demo:** _coming soon_
 
@@ -97,8 +97,4 @@ Output in `dist/` — deploy to Vercel, Netlify, or any static host.
 
 ## Backend
 
-This frontend requires the companion Rails API: [launch-tracker-api](https://github.com/yourusername/launch-tracker-api). The API aggregates data from Launch Library 2 and exposes REST endpoints for launches, rockets, and statistics.
-
-## License
-
-MIT
+This frontend requires the companion Rails API: [launch-tracker-api](https://github.com/AlessandroGuelpa/launcher-tracker-api). The API aggregates data from Launch Library 2 and exposes REST endpoints for launches, rockets, and statistics.

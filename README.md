@@ -6,10 +6,6 @@ Mission-control style dashboard for global orbital launch data. Consumes the [La
 
 ---
 
-## Screenshots
-
-_Add screenshots here after deploy — homepage with countdown, launches list, stats page._
-
 ## Features
 
 - **Live countdown** — T-minus timer to the next scheduled launch, updating every second
